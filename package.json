@@ -1,0 +1,47 @@
+{
+  "name": "elgolea-fashion-v2",
+  "version": "2.0.0",
+  "description": "EL GOLEA FASHION v2 - منظومة متكاملة لإدارة محلات الألبسة والأحذية",
+  "main": "out/main/index.js",
+  "author": "EL GOLEA DEV",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck": "tsc --noEmit",
+    "build:win": "npm run build && electron-builder --win"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "9.6.0",
+    "jsbarcode": "^3.11.6",
+    "node-machine-id": "^1.1.12"
+  },
+  "devDependencies": {
+    "@electron-toolkit/preload": "^3.0.0",
+    "@electron-toolkit/utils": "^3.0.0",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^20.17.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "autoprefixer": "^10.4.19",
+    "clsx": "^2.1.1",
+    "electron": "28.2.10",
+    "electron-builder": "^24.13.0",
+    "electron-vite": "^2.3.0",
+    "lucide-react": "^0.460.0",
+    "postcss": "^8.4.38",
+    "qrcode.react": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.5.4",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.0",
+    "zustand": "^4.5.5"
+  }
+}

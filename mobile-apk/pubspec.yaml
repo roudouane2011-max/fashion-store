@@ -1,0 +1,49 @@
+name: elgolea_fashion_mobile
+description: "EL GOLEA FASHION — التطبيق المحمول الرسمي المتصل بالكاشير عبر شبكة المحل Wi-Fi"
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.14.1
+  mobile_scanner: ^7.5.0
+  shared_preferences: ^2.5.6
+  permission_handler: ^13.0.2
+  image_picker: ^1.2.4
+  url_launcher: ^6.3.3
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  uuid: ^4.6.0
+  http: ^1.6.0
+  connectivity_plus: ^7.3.2
+  intl: ^0.20.3
+  crypto: ^3.0.8
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/Cairo.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#10131B"
+  adaptive_icon_foreground: "assets/icon.png"
